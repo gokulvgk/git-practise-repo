@@ -1,2 +1,1 @@
-themes = [purple]
-# purple mode feature added
+themes = [dark, purple]
